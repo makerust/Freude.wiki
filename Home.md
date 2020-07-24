@@ -1,0 +1,2 @@
+# Introduction
+This is a multidisciplinary project repository with the end goal of creating a replacement of the Nintendo Joycons Joystick with a touch pad. This project is inspired by the write up by [Matteo Pisani](https://blog.usejournal.com/how-i-hacked-nintendo-joy-con-controller-8ac22d75b0b8) but aims to create a more integrated end product. 
